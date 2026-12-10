@@ -1,14 +1,14 @@
-# مجلس · جرّب فكرة مشروعك قبل ما تصرف
+<div dir="rtl">
 
-**شوف مين ممكن يشتري، ومين يرفض، وليش.**
+# مجلس · جرّب فكرة مشروعك مع ١٠٠ مشتري افتراضي
 
-صفحة الهدية: [aljnada.com/5am/idea](https://aljnada.com/5am/idea/) · من فيديو [@hamada.5am](https://www.instagram.com/hamada.5am/)
+شوف مين ممكن يشتري، ومين يرفض، وليش.
 
-### 1. اكتب فكرتك
+**👈 الخطوات كاملة عالموبايل: [aljnada.com/5am/idea](https://aljnada.com/5am/idea/)**
 
-افتح Claude بمحادثة جديدة والصق البرومبت اللي تحت. عدّل المثال حسب مشروعك: الفكرة، المدينة، السعر وطريقة البيع. ابدأ بـ٢٠ مشتري افتراضي، لأن العدد الأكبر بياخد وقت وبيستهلك أكثر من حدّ استخدامك.
+الصق هالبرومبت بمحادثة جديدة مع Claude، وعدّل المثال حسب مشروعك:
 
-**انسخ وعدّل حسب مشروعك**
+</div>
 
 ```
 اختبر فكرة مشروعي مع ٢٠ مشتري افتراضي:
@@ -35,38 +35,6 @@
 واحكيلي كم شخصية ما اكتمل ردّها.
 ```
 
-### 2. شو طلع بالتجربة؟
-
-Claude اختبر فكرة العطور. من أصل ٢٠ شخصية، اكتملت ردود ١٠ بس. هاي نتائج هالعشرة:
-
-- **تصنيف الأداة:** ٣ بيشتروا و٧ بيرفضوا
-- **أبرز سبب للرفض:** ٦ من السبعة عندهم مشكلة بالثقة
-- **مثال على الاعتراض:** ما بدفع ١٥ دينار لقنينة عطر من رسالة
-- **شو ممكن يغيّر رأيهم؟:** يشمّوا العطر قبل ما يدفعوا، أو ينصحهم فيه صاحب بثقوا فيه، أو يلاقوه بمحل بعرفوه
-- **الاستعداد لتجربة العيّنات:** ٨ من العشرة مستعدين يجرّبوا العيّنات بدينارين
-
-> الأداة صنّفت بعض الردود ضمن بيشتري، مع إنها اختارت العيّنات أول، أو اشترطت تجرّب العطر قبل شراء القنينة.
-
-### 3. إذا عندك Claude Code
-
-الصق الرابط والطلب اللي تحته بمحادثة جديدة، واطلب منه يثبّت الأدوات الـ١١.
-
-**انسخ والصق في Claude Code**
-
-```
-https://github.com/Jakeschincariol/founder-skill
-
-install skill
-```
-
-> الأداة نفسها مجانية، واستخدام Claude حسب خطتك وحدود حسابك.
-
-### كيف تستفيد من النتيجة؟
-
-- هدول مشترين افتراضيين، مش ناس اشتروا منك. استخدم اعتراضاتهم لتعرف شو تسأل زباينك الحقيقيين.
-- النسبة اللي بتطلع مش توقّع لمبيعاتك. قبل ما تصرف، جرّب العرض مع ناس من الفئة اللي بدك تبيعها، وشوف ردّهم.
-- الأداة من تطوير جيك شينكاريول، ومجانية برخصة MIT.
-
 ---
 
-**English:** Arabic edition of [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (MIT, © 2026 Jake Schincariol). This fork adds this Arabic guide and a ready paste-in prompt that works in normal Claude (phone or web) without installing anything. The original eleven skills and their LICENSE are unchanged below; the original English README is kept as [`README.en.md`](README.en.md).
+**English:** Arabic edition of [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (MIT, © 2026 Jake Schincariol). Adds an Arabic paste-in prompt that works in normal Claude (phone or web) with no install. The eleven skills and LICENSE are unchanged; the original README is [`README.en.md`](README.en.md).
